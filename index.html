@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
-<title>宜蘭冬季賞鳥回憶錄（色鉛筆插畫版）</title>
-<meta name="claude:search" content="一本色鉛筆插畫風格的賞鳥旅遊回憶錄網頁，記錄冬天四天在新北田寮洋與宜蘭各地觀察到的鳥類。讀者可以捲動閱讀每天的行程、依記錄先後排列的明星鳥色鉛筆插畫、不同棲地的鳥種比較、數量排行與全部鳥種清單，並點連結打開原始 eBird 紀錄。像一本有插畫的自然觀察日誌或賞鳥繪本。">
+<title>田寮洋‧宜蘭冬季賞鳥回憶錄</title>
+<meta name="claude:search" content="一本色鉛筆插畫風格的賞鳥旅遊回憶錄網頁，記錄冬天四天在新北田寮洋與宜蘭各地觀察到的鳥類。讀者可以捲動閱讀每天的行程、依記錄先後排列的明星鳥色鉛筆插畫、福山植物園的山羌與獼猴、不同棲地的鳥種比較、數量排行與全部鳥種清單，並點連結打開原始 eBird 紀錄。像一本有插畫的自然觀察日誌或賞鳥繪本。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
@@ -70,7 +70,6 @@ nav.scroll a:hover{background:var(--hl)}
 .stops{display:grid;gap:18px;border-left:3px dotted color-mix(in srgb,var(--line) 55%,transparent);padding-left:clamp(14px,2.4vw,28px)}
 .stop{padding:16px clamp(14px,2vw,24px) 18px;background:var(--paper)}
 .stop::before{content:"";position:absolute;left:calc(-1*clamp(14px,2.4vw,28px) - 10px);top:26px;width:15px;height:15px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 3px var(--bg);-webkit-mask:var(--pen);mask:var(--pen)}
-.stop.star{background:color-mix(in srgb,var(--hl) 30%,var(--bg))}
 .stop .top{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
 .stop .t{font-size:22px;color:var(--blue);font-weight:700}
 .stop .k{color:var(--soft);font-size:15px;width:100%}
@@ -80,7 +79,7 @@ nav.scroll a:hover{background:var(--hl)}
 .chips li{padding:2px 12px;font-size:16px;background:var(--paper);border:1.3px solid color-mix(in srgb,var(--line) 48%,transparent);border-radius:14px 4px 14px 5px}
 .stop a.go{display:inline-flex;align-items:center;min-height:44px;font-size:16px}
 
-.stars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,262px),1fr));gap:clamp(18px,2.5vw,30px);margin-top:20px}
+.stars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(18px,2.5vw,30px);margin-top:20px}
 .card{padding:14px 20px 18px;background:var(--paper)}
 .card:nth-child(odd){transform:rotate(-.4deg)}.card:nth-child(even){transform:rotate(.35deg)}
 .card img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;display:block;margin-bottom:6px;mix-blend-mode:multiply}
@@ -145,7 +144,7 @@ footer p{max-width:none}
 <span class="date sketch">2026 年 12 月 11 日到 14 日</span>
 <h1>冬天的宜蘭，<br>四天記錄 120 種鳥</h1>
 <p class="sub">一本用 14 份 eBird 紀錄整理成的賞鳥回憶錄</p>
-<p>台灣位在<span class="mark">東亞—澳大拉西亞遷徙線</span>上，每年秋冬，大量在西伯利亞、中國東北和蒙古繁殖的候鳥會南下度冬。這趟旅程由一群鳥友（紀錄上寫著 29 人）同行，從新北市貢寮的田寮洋出發，沿海岸南下宜蘭，走過水田、河口沙洲、漁港、魚塭、水鳥保護區，最後進入山區的闊葉林。</p>
+<p>台灣位在<span class="mark">東亞—澳大拉西亞遷徙線</span>上，每年秋冬，大量在西伯利亞、中國東北和蒙古繁殖的候鳥會南下度冬。這趟旅程由一群鳥友同行，從台中出發，到田寮洋，沿海岸南下宜蘭，走過水田、河口沙洲、漁港、魚塭、水鳥保護區，最後進入山區的闊葉林。</p>
 <p>四天、12 個地點、14 份紀錄，累積 120 種、1,343 隻次的鳥。其中最難得的，是在蘭陽溪口同時記錄到小天鵝、鴻雁與白額雁，以及好幾種在台灣難得一見的迷鳥與稀有冬候鳥。</p>
 </div>
 <figure class="art">
@@ -164,7 +163,7 @@ footer p{max-width:none}
 
 <div class="band" style="padding-block:0">
 <nav class="wrap scroll" aria-label="章節">
-<a href="#trip">四天的路線</a><a href="#stars">明星鳥</a><a href="#habitat">棲地與鳥相</a><a href="#most">數量與特有種</a><a href="#all">全部 120 種</a><a href="#words">名詞解釋</a>
+<a href="#trip">四天的路線</a><a href="#stars">明星鳥</a><a href="#fushan">福山植物園的動物</a><a href="#habitat">棲地與鳥相</a><a href="#most">數量與特有種</a><a href="#all">全部 120 種</a><a href="#words">名詞解釋</a>
 </nav>
 </div>
 
@@ -181,79 +180,122 @@ footer p{max-width:none}
 <section class="band" id="stars" style="background:color-mix(in srgb,var(--blue) 6%,var(--bg))">
 <div class="wrap">
 <h2>這趟的明星鳥</h2>
-<p>這 8 種鳥有的是偏離遷徙路線的迷鳥，有的在台灣數量稀少，或被列為保育類。卡片依照第一次記錄到的先後排列，從第一天下午田寮洋的黑頭鵐，到最後一天下午下埔的川秋沙；鴛鴦和朱鸝出現在同一份紀錄裡，依清單上的順序排列。這次紀錄沒有註明性別，黑頭鵐畫的是母鳥，其餘畫的是特徵最明顯的公鳥。</p>
+<p>這 9 種鳥有的是偏離遷徙路線的迷鳥，有的在台灣數量稀少，或被列為保育類。卡片依照第一次記錄到的先後排列，從第一天上午田寮洋的藍喉鴝，到最後一天下午下埔的川秋沙；朱鸝和鴛鴦記錄在同一份紀錄裡。這次紀錄沒有註明性別，黑頭鵐畫的是母鳥，其餘畫的是特徵最明顯的公鳥。</p>
 <div class="stars">
 
 <article class="card sketch">
 <span class="no" aria-label="第 1 種記錄到的明星鳥">1</span>
-<img src="img/bunting.webp" width="501" height="334" loading="lazy" alt="黑頭鵐母鳥色鉛筆插畫：停在灌叢枝條上的鵐，全身灰褐色帶深色縱紋，腹部偏黃，粗厚的灰色圓錐形嘴">
+<img src="img/bluethroat.webp" width="780" height="520" loading="lazy" alt="藍喉鴝公鳥色鉛筆插畫：停在細樹枝上，褐色頭頂與白色眉線，喉部亮藍色、中央有橘紅色斑，下方依序是藍、黑、白、橘紅色的胸帶，腹部淡黃褐色">
+<h3>藍喉鴝 <i class="sci">Luscinia svecica</i></h3>
+<div class="tags"><span><i>12/11（五）・</i><i>田寮洋</i></span><em>台灣：不普遍冬候鳥</em></div>
+<p><b>辨識：</b>公鳥的喉部到胸前是一片亮藍色，藍色下方接著黑、白、橘紅色的胸帶，英文名 Bluethroat 就是「藍色喉嚨」的意思。眼睛上方有明顯的白色眉線，尾羽基部兩側是橘紅色，張開尾巴時特別醒目。冬天的公鳥顏色會變得比較暗淡，母鳥的喉部則多半是白色。</p>
+<p><b>生態：</b>從歐洲、西伯利亞到阿拉斯加西部都有繁殖，冬天南下到北非、南亞和東南亞度冬。牠們個性隱密，喜歡在水邊草叢和田埂下的地面找昆蟲，常把尾巴翹起又張開。這趟在田寮洋的第一天上午和第二天清晨各記錄到一次，有可能是同一隻。</p>
+</article>
+
+<article class="card sketch">
+<span class="no" aria-label="第 2 種記錄到的明星鳥">2</span>
+<img src="img/bunting.webp" width="780" height="520" loading="lazy" alt="黑頭鵐母鳥色鉛筆插畫：抓著掛著水珠的草莖，背部和翅膀褐色帶深色縱紋，胸腹淡黃褐色，粗厚的圓錐形嘴，背景是綠色草叢">
 <h3>黑頭鵐 <i class="sci">Melophus melanocephalus</i></h3>
-<div class="tags"><span><i>12/11（五）14:07・</i><i>田寮洋・1&nbsp;隻</i></span><em>台灣：迷鳥</em></div>
+<div class="tags"><span><i>12/11（五）・</i><i>田寮洋</i></span><em>台灣：迷鳥</em></div>
 <p><b>辨識：</b>插畫畫的是母鳥。母鳥的頭和背部是低調的灰褐色，背上有細細的深色縱紋，腹部淡黃白色，尾下覆羽帶黃色。名字裡的「黑頭」來自繁殖期的公鳥，牠們有黑色的頭、鮮黃色的喉與腹部和栗紅色的背。紀錄者註記「過冬、嘴厚、體形大」，粗厚的圓錐形嘴和偏大的體型，正是辨認母鳥時和其他鵐類的區別。</p>
 <p><b>為什麼難得：</b>黑頭鵐在東南歐到伊朗一帶繁殖，冬天主要到印度度冬，正常的遷徙路線並不經過台灣。偏離原本路線、意外出現在一個地方的鳥，稱為「迷鳥」。</p>
 </article>
 
 <article class="card sketch">
-<span class="no" aria-label="第 2 種記錄到的明星鳥">2</span>
-<img src="img/owl.webp" width="519" height="346" loading="lazy" alt="短耳鴞色鉛筆插畫：蹲在草叢中的貓頭鷹，全身黃褐色帶深褐色斑紋，淡色臉盤中有一對黃色眼睛">
+<span class="no" aria-label="第 3 種記錄到的明星鳥">3</span>
+<img src="img/owl.webp" width="780" height="520" loading="lazy" alt="短耳鴞色鉛筆插畫：停在長著綠葉的樹枝上，正面看著前方，全身黃褐色帶深褐色斑紋，頭頂有兩撮短短的耳羽，淡色臉盤中有一對被黑色圍繞的黃色眼睛">
 <h3>短耳鴞 <i class="sci">Asio flammeus</i></h3>
-<div class="tags"><span><i>12/12（六）06:22・</i><i>田寮洋・1&nbsp;隻</i></span><em>台灣：不普遍冬候鳥，保育類</em></div>
+<div class="tags"><span><i>12/12（六）・</i><i>田寮洋</i></span><em>台灣：不普遍冬候鳥，保育類</em></div>
 <p><b>辨識：</b>身體淡黃褐色，胸前有深褐色縱紋；淡色的臉盤把黃色眼睛襯托得很醒目，眼睛周圍是一圈黑色。名字裡的「短耳」其實是頭頂兩撮很短的羽毛，平常幾乎看不出來。</p>
 <p><b>生態：</b>除了澳洲和南極洲，各大洲都有分布，是少數在草原、農田等開闊地築巢與活動的貓頭鷹。多數貓頭鷹在夜間活動，短耳鴞卻常在清晨與黃昏低飛，搜尋鼠類。</p>
 </article>
 
 <article class="card sketch">
-<span class="no" aria-label="第 3 種記錄到的明星鳥">3</span>
-<img src="img/wagtail.webp" width="504" height="336" loading="lazy" alt="山鶺鴒色鉛筆插畫：站在水邊石頭上的小鳥，灰褐色背部，白色腹部，胸前有兩道黑色橫帶，翅膀有白色翼帶，尾巴細長">
+<span class="no" aria-label="第 4 種記錄到的明星鳥">4</span>
+<img src="img/wagtail.webp" width="780" height="520" loading="lazy" alt="山鶺鴒色鉛筆插畫：站在地面上的小鳥，橄欖褐色的背部，白色眉線，白色胸前有兩道黑色橫帶，黑色翅膀上有兩條淡黃白色翼帶，尾巴細長，粉紅色的腳">
 <h3>山鶺鴒 <i class="sci">Dendronanthus indicus</i></h3>
-<div class="tags"><span><i>12/13（日）06:32・</i><i>宜蘭縣政中心・1&nbsp;隻</i></span><em>台灣：不普遍過境鳥與冬候鳥</em></div>
+<div class="tags"><span><i>12/13（日）・</i><i>宜蘭縣政中心</i></span><em>台灣：不普遍過境鳥與冬候鳥</em></div>
 <p><b>辨識：</b>背部橄欖褐色、腹部白色，胸前有兩道黑色橫帶，翅膀上兩條寬白色翼帶很醒目，眼睛上方有白色眉線。</p>
 <p><b>特別的地方：</b>大多數鶺鴒在水邊活動、尾巴上下擺動；山鶺鴒卻偏好林下陰暗處，走路時把身體和尾巴<span class="mark">左右</span>擺動。牠是山鶺鴒屬唯一的一種鳥。在東亞北部繁殖，冬天到南亞與東南亞。</p>
 </article>
 
 <article class="card sketch">
-<span class="no" aria-label="第 4 種記錄到的明星鳥">4</span>
+<span class="no" aria-label="第 5 種記錄到的明星鳥">5</span>
 <img src="img/swan.webp" width="536" height="357" loading="lazy" alt="小天鵝色鉛筆插畫：在水面游動的白色天鵝，脖子直立，黑色的嘴基部帶黃色">
 <h3>小天鵝 <i class="sci">Cygnus columbianus</i></h3>
-<div class="tags"><span><i>12/13（日）10:16・</i><i>蘭陽溪口・9&nbsp;隻</i></span><em>台灣：罕見冬候鳥</em></div>
+<div class="tags"><span><i>12/13（日）・</i><i>蘭陽溪口</i></span><em>台灣：罕見冬候鳥</em></div>
 <p><b>辨識：</b>全身雪白，黑色的嘴基部帶黃色。和體型更大的大天鵝相比，小天鵝的黃色範圍較小、邊緣較圓，通常不超過嘴的一半；游泳時脖子常保持直立。</p>
 <p><b>生態：</b>夏天在北極圈附近的凍原繁殖，東亞的族群冬天主要南下到中國長江中下游、日本和韓國度冬。台灣不在牠們固定的度冬範圍內，這次一群 9 隻停在蘭陽溪口，十分難得。</p>
 </article>
 
 <article class="card sketch">
-<span class="no" aria-label="第 5 種記錄到的明星鳥">5</span>
-<img src="img/falcated.webp" width="520" height="347" loading="lazy" alt="羅文鴨公鳥色鉛筆插畫：在水面游動，頭部有綠色與栗色光澤，白色喉部與黑色頸環，灰色細紋身體，鐮刀狀的三級飛羽垂在身後">
+<span class="no" aria-label="第 6 種記錄到的明星鳥">6</span>
+<img src="img/falcated.webp" width="780" height="520" loading="lazy" alt="羅文鴨公鳥色鉛筆插畫：在平靜的水面游動，頭頂栗褐色、頭側到後頸是亮綠色，白色喉部與黑色頸環，胸前有鱗片狀花紋，灰色身體，鐮刀狀的三級飛羽垂在身後，尾下有淡黃色三角斑">
 <h3>羅文鴨 <i class="sci">Mareca falcata</i></h3>
-<div class="tags"><span><i>12/13（日）13:36・</i><i>無尾港・1&nbsp;隻</i></span><em>IUCN：近危（NT）</em></div>
+<div class="tags"><span><i>12/13（日）・</i><i>無尾港</i></span><em>IUCN：近危（NT）</em></div>
 <p><b>辨識：</b>公鳥的頭有綠色與銅色的金屬光澤，後腦的羽毛延長、垂到頸後；白色的喉部下方有一圈黑色頸環。英文名 falcated 意思是「鐮刀狀」，指的是牠延長、彎曲垂在身後的三級飛羽。尾下兩側還有一塊淡黃色三角斑。</p>
 <p><b>生態：</b>在西伯利亞東部、蒙古和中國東北繁殖，冬天到東亞各地度冬。全球族群被 IUCN 列為近危，在台灣是不普遍的冬候鳥。</p>
 </article>
 
 <article class="card sketch">
-<span class="no" aria-label="第 6 種記錄到的明星鳥">6</span>
-<img src="img/mandarin.webp" width="536" height="357" loading="lazy" alt="鴛鴦公鳥色鉛筆插畫：在水面游動，紅色的嘴、白色寬眉斑、橘色鬢毛、背上一對橘色帆羽，胸部紫色帶黑白條紋，身側金黃色">
-<h3>鴛鴦 <i class="sci">Aix galericulata</i></h3>
-<div class="tags"><span><i>12/14（一）09:33・</i><i>福山植物園・1&nbsp;隻</i></span><em>台灣：不普遍留鳥，保育類</em></div>
-<p><b>辨識：</b>公鳥色彩極為華麗：紅色的嘴、從眼睛延伸到後頸的白色寬眉斑、橘色的「鬢毛」，以及背上一對豎起的橘色帆狀羽毛（由三級飛羽特化而成）。母鳥則是低調的灰褐色，眼睛周圍有白色眼圈和一道向後的白線。</p>
-<p><b>生態：</b>鴛鴦在樹洞裡築巢，雛鳥孵出後不久就會從高處的巢洞跳到地面。台灣有少量野生族群，棲息在中低海拔山區的溪流和湖泊。</p>
-</article>
-
-<article class="card sketch">
 <span class="no" aria-label="第 7 種記錄到的明星鳥">7</span>
-<img src="img/oriole.webp" width="520" height="347" loading="lazy" alt="朱鸝色鉛筆插畫：停在結著紅色小果的樹枝上，黑色頭部與翅膀，紅色身體和長長的紅色尾羽">
+<img src="img/oriole.webp" width="780" height="520" loading="lazy" alt="朱鸝色鉛筆插畫：停在長著青苔的樹枝上，黑色的頭和翅膀，白色眼睛，藍灰色的嘴，背部與尾羽朱紅色，白色腹部布滿黑色斑點">
 <h3>朱鸝 <i class="sci">Oriolus traillii</i></h3>
-<div class="tags"><span><i>12/14（一）09:33・</i><i>福山植物園・2&nbsp;隻</i></span><em>台灣：稀有留鳥，保育類</em></div>
+<div class="tags"><span><i>12/14（一）・</i><i>福山植物園</i></span><em>台灣：稀有留鳥，保育類</em></div>
 <p><b>辨識：</b>頭、頸和翅膀是黑色，身體與尾羽是鮮豔的朱紅色，嘴則是藍灰色。台灣的朱鸝屬於特有亞種，紅色比其他地區的族群更鮮明。</p>
 <p><b>生態：</b>棲息在中低海拔、保存良好的闊葉林，多半在樹冠層活動，不容易看到。台灣的族群數量稀少，被列為保育類野生動物；福山植物園這類完整的森林，正是牠們重要的棲地。</p>
 </article>
 
 <article class="card sketch">
 <span class="no" aria-label="第 8 種記錄到的明星鳥">8</span>
+<img src="img/mandarin.webp" width="780" height="520" loading="lazy" alt="鴛鴦公鳥色鉛筆插畫：站在長著青苔的地面上，紅色的嘴、白色寬眉斑、橘色鬢毛、背上一對橘色帆羽，胸部紫色帶黑白條紋，身側金黃褐色，橘色的腳">
+<h3>鴛鴦 <i class="sci">Aix galericulata</i></h3>
+<div class="tags"><span><i>12/14（一）・</i><i>福山植物園</i></span><em>台灣：不普遍留鳥，保育類</em></div>
+<p><b>辨識：</b>公鳥色彩極為華麗：紅色的嘴、從眼睛延伸到後頸的白色寬眉斑、橘色的「鬢毛」，以及背上一對豎起的橘色帆狀羽毛（由三級飛羽特化而成）。母鳥則是低調的灰褐色，眼睛周圍有白色眼圈和一道向後的白線。</p>
+<p><b>生態：</b>鴛鴦在樹洞裡築巢，雛鳥孵出後不久就會從高處的巢洞跳到地面。台灣有少量野生族群，棲息在中低海拔山區的溪流和湖泊。</p>
+</article>
+
+<article class="card sketch">
+<span class="no" aria-label="第 9 種記錄到的明星鳥">9</span>
 <img src="img/merganser.webp" width="528" height="352" loading="lazy" alt="川秋沙公鳥色鉛筆插畫：在水面游動，深綠色的頭有蓬鬆的後冠，紅色細長的嘴，白色身體與黑色背部">
 <h3>川秋沙 <i class="sci">Mergus merganser</i></h3>
-<div class="tags"><span><i>12/14（一）14:27・</i><i>下埔・1&nbsp;隻</i></span><em>台灣：稀有冬候鳥</em></div>
+<div class="tags"><span><i>12/14（一）・</i><i>下埔</i></span><em>台灣：稀有冬候鳥</em></div>
 <p><b>辨識：</b>公鳥頭部是帶光澤的深綠色，身體白色並常帶淡淡的鮭紅色，背部黑色；母鳥則是栗褐色的頭，後腦有蓬鬆的羽冠。兩性都有細長的紅色嘴，尖端帶鉤。</p>
 <p><b>生態：</b>秋沙鴨類的嘴緣有一排鋸齒狀的突起，能牢牢咬住滑溜的魚，所以英文俗稱 sawbill（鋸嘴鴨）。牠們在北半球寒溫帶森林的湖泊、河流繁殖，常利用樹洞築巢。</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="band" id="fushan" style="background:color-mix(in srgb,var(--green) 7%,var(--bg))">
+<div class="wrap">
+<h2>福山植物園的動物</h2>
+<p>第四天在福山植物園，除了鳥，也遇到幾種森林和水邊的動物。這裡保存了大片低海拔闊葉林，園區裡還有水生池，是觀察野生哺乳類和爬蟲類的好地方。這些動物不在 eBird 的鳥類紀錄裡，是這趟額外的收穫。</p>
+<div class="stars">
+
+<article class="card sketch">
+<img src="img/muntjac.webp" width="780" height="520" loading="lazy" alt="臺灣山羌公鹿色鉛筆插畫：站在草地上，身體深褐色，頭部和頸部橘褐色，額頭有兩道黑色稜紋，頭頂一對短而向後彎的角，耳朵大大的">
+<h3>山羌 <i class="sci">Muntiacus reevesi</i></h3>
+<div class="tags"><span><i>12/14（一）・</i><i>福山植物園</i></span><em>台灣：特有亞種</em></div>
+<p><b>辨識：</b>台灣體型最小的鹿，大小和一隻中型狗差不多。身體深褐色，頭和頸偏橘褐色，額頭有兩道黑色的稜紋。公鹿頭上有一對短短的角，嘴角還有露出來的獠牙；母鹿沒有角。</p>
+<p><b>生態：</b>這天在園區裡一共看到 8 隻。山羌常在清晨和黃昏到林緣、草地吃嫩葉和落果；受到驚嚇時會發出像狗吠的叫聲，所以也被叫做「吠鹿」。台灣的山羌是特有亞種，過去曾因為狩獵而減少，近年族群已經回升。</p>
+</article>
+
+<article class="card sketch">
+<img src="img/macaque.webp" width="780" height="520" loading="lazy" alt="臺灣獼猴色鉛筆插畫：趴在落葉堆上休息，全身灰褐色的長毛，臉部是粉紅色，琥珀色的眼睛看向前方">
+<h3>臺灣獼猴 <i class="sci">Macaca cyclopis</i></h3>
+<div class="tags"><span><i>12/14（一）・</i><i>福山植物園</i></span><em>台灣：特有種</em></div>
+<p><b>辨識：</b>全身是灰褐色的毛，臉部沒有毛、呈粉紅色。牠們的臉頰內側有「頰囊」，可以先把食物塞進去，再找安全的地方慢慢吃。</p>
+<p><b>生態：</b>臺灣獼猴是台灣唯一的原生猴類，成群生活，吃果實、嫩葉和昆蟲。在步道上遇到時，請保持距離、不要餵食，也別讓牠們看到裝著食物的袋子，以免牠們養成向人搶食的習慣。</p>
+</article>
+
+<article class="card sketch">
+<img src="img/turtle.webp" width="780" height="520" loading="lazy" alt="柴棺龜色鉛筆插畫：剛從池塘爬上岸，黑色的背甲和伸長的脖子上沾滿綠色浮萍，周圍有青苔和小草">
+<h3>柴棺龜 <i class="sci">Mauremys mutica</i></h3>
+<div class="tags"><span><i>12/14（一）・</i><i>福山植物園</i></span><em>台灣：保育類</em></div>
+<p><b>辨識：</b>背甲是褐色到黑褐色，頭部側面從眼睛後方延伸出一條黃色的線紋，所以英文名叫 Yellow Pond Turtle。插畫中的柴棺龜剛從池塘爬上岸，殼上和脖子上都沾滿了綠色的浮萍。</p>
+<p><b>生態：</b>棲息在低海拔的池塘、水田和水流緩慢的溪溝，是雜食性的淡水龜，會吃水草、昆蟲和小魚蝦。因為棲地減少、非法捕捉，加上外來種紅耳龜的競爭，野外族群越來越少，在台灣被列為保育類野生動物。</p>
 </article>
 
 </div>
@@ -331,22 +373,22 @@ footer p{max-width:none}
 {
 const days=[
 {n:1,date:'12 月 11 日（五）',area:'新北市貢寮・田寮洋',sp:50,nw:50,txt:'田寮洋位在新北市貢寮的雙溪下游，由水田、休耕田、水塘和草澤組成，長期以來是北台灣觀察過境鳥與冬候鳥的熱點。第一天在這裡上午、下午各記錄一次，共 50 種。',stops:[
-{t:'10:17',p:'田寮洋濕地',k:'新北市貢寮・田野濕地',n:38,m:46,id:'S416367891',txt:'這是全程種類最多的一份紀錄。田埂上有 18 隻東方黃鶺鴒，邊走邊上下擺尾，是鶺鴒科的典型動作；水塘裡有 12 隻小水鴨，還有一隻從北方南下度冬的白額雁。紅隼與藍喉鴝也在這次出現。',hi:['白額雁','藍喉鴝','紅隼','東方黃鶺鴒 18 隻']},
+{t:'10:17',p:'田寮洋濕地',k:'新北市貢寮・田野濕地',n:38,m:46,id:'S416367891',txt:'這是全程種類最多的一份紀錄。田裡有 18 隻東方黃鶺鴒，邊走邊上下擺尾，是鶺鴒科的典型動作；水塘裡有 12 隻小水鴨，還有一隻從北方南下度冬的白額雁。紅隼與藍喉鴝也在這次出現。',hi:['白額雁','藍喉鴝','紅隼','東方黃鶺鴒 18 隻']},
 {t:'14:07',p:'田寮洋濕地',k:'新北市貢寮・下午再走一次',n:25,m:135,id:'S416391319',txt:'下午花了兩個多小時細細走過。空中出現專門捕魚的魚鷹，草叢裡則找到一隻迷鳥黑頭鵐。紀錄者特別註記「過冬、嘴厚、體形大」，這些觀察正是把牠和其他鵐類區分開來的線索。',hi:['黑頭鵐','魚鷹','白腰文鳥 12 隻']}]},
 {n:2,date:'12 月 12 日（六）',area:'田寮洋到宜蘭頭城',sp:62,nw:31,txt:'清晨先回田寮洋，接著沿海岸南下進入宜蘭頭城，一天經過田野、溪口、漁港、埤塘與魚塭共 5 個地點。這天記錄 62 種，其中 31 種是第一天沒有出現的，可見棲地一換，鳥相也跟著改變。',stops:[
 {t:'06:22',p:'田寮洋濕地',k:'新北市貢寮・日出時分再訪',n:23,m:124,id:'S416549075',txt:'日出時分的田寮洋，記錄到一隻短耳鴞，牠是少數會在晨昏時段到開闊草地活動的貓頭鷹。另有頭頂長著細長羽冠的小辮鴴，以及台灣特有種臺灣畫眉；空中的黑鳶增加到 10 隻。',hi:['短耳鴞','小辮鴴','臺灣畫眉','黑鳶 10 隻']},
 {t:'11:29',p:'頂埔',k:'宜蘭頭城',n:6,m:16,id:'S416806291',txt:'只停留 16 分鐘，6 種鳥裡就有 54 隻花嘴鴨和 32 隻鳳頭潛鴨。前者是在水面覓食的浮鴨，後者會整隻潛入水中，兩類鴨子利用同一片水域的不同深度。',hi:['花嘴鴨 54 隻','鳳頭潛鴨 32 隻']},
 {t:'11:49',p:'竹安溪口',k:'宜蘭頭城・溪流出海口（IBA）',n:21,m:34,id:'S416806273',txt:'竹安溪口被列為重要野鳥棲地。水面上的 67 隻白冠雞全身黑色，只有嘴和額板是白色；岸邊還記錄到栗小鷺、黃小鷺這兩種擅長隱身在草叢中的小型鷺科鳥類。',hi:['白冠雞 67 隻','栗小鷺','黃小鷺','紫鷺']},
-{t:'14:29',p:'梗枋漁港',k:'宜蘭頭城・正對龜山島',n:36,m:85,id:'S416806300',txt:'漁港正對龜山島，這份紀錄有 36 種，是全程第二多。這裡第一次記錄到全球瀕危的黑面琵鷺（6 隻），還有 56 隻鳳頭潛鴨、黑頸鸊鷉與 6 隻粉紅鸚嘴。水鳥和灌叢鳥類同時出現，反映港區周邊棲地的多樣。',hi:['黑面琵鷺 6 隻','黑頸鸊鷉','粉紅鸚嘴','白額雁 4 隻']},
+{t:'14:29',p:'梗枋漁港',k:'宜蘭頭城・正對龜山島',n:36,m:85,id:'S416806300',txt:'漁港正對龜山島，這份紀錄有 36 種，是全程第二多。這裡記錄到全球瀕危的黑面琵鷺（6 隻），還有 56 隻鳳頭潛鴨、黑頸鸊鷉與 6 隻粉紅鸚嘴。水鳥和灌叢鳥類同時出現，反映港區周邊棲地的多樣。',hi:['黑面琵鷺 6 隻','黑頸鸊鷉','粉紅鸚嘴','白額雁 4 隻']},
 {t:'16:36',p:'大塭路魚塭',k:'宜蘭・魚塭',n:10,m:25,id:'S416806310',txt:'傍晚的魚塭記錄到 4 隻白眼潛鴨。這種潛鴨的公鳥虹膜是白色的，全球族群被列為近危（NT），在台灣並不常見。',hi:['白眼潛鴨 4 隻','鳳頭潛鴨 22 隻']}]},
 {n:3,date:'12 月 13 日（日）',area:'宜蘭市到蘇澳',sp:62,nw:22,txt:'從宜蘭市一路南下到蘇澳，經過城市綠地、河口沙洲與海岸保護區。這天記錄 62 種，新增 22 種；全程最受矚目的天鵝與雁，都集中在蘭陽溪口。',stops:[
 {t:'06:32',p:'宜蘭縣政中心',k:'宜蘭市・城市綠地',n:28,m:93,id:'S416806329',txt:'縣政中心的草地和樹林記錄到 28 種。除了台灣特有種五色鳥，還有白腹鶇、赤腹鶇、斑點鶇、中國黑鶇四種鶇科鳥類，以及明星鳥山鶺鴒，說明城市綠地也能成為候鳥的中繼站。',hi:['山鶺鴒','五色鳥','中國黑鶇','寬嘴鶲']},
-{t:'10:16',p:'蘭陽溪口',k:'宜蘭壯圍・新南延伸沙洲（IBA）',n:29,m:65,id:'S416806347',star:1,txt:'全程的高潮。蘭陽溪在這裡注入太平洋，河口沙洲上同時出現 9 隻小天鵝、32 隻白額雁、1 隻鴻雁，以及 1 隻無法確定是寒林豆雁或凍原豆雁的豆雁，都是從北方南下度冬的雁鴨科大型水鳥。鴻雁的野生族群被 IUCN 列為易危（VU）。這裡另有 9 隻黑面琵鷺與 65 隻鸕鷀。',hi:['小天鵝 9 隻','鴻雁','白額雁 32 隻','黑面琵鷺 9 隻','鸕鷀 65 隻']},
+{t:'10:16',p:'蘭陽溪口',k:'宜蘭壯圍・新南延伸沙洲（IBA）',n:29,m:65,id:'S416806347',txt:'蘭陽溪在這裡注入太平洋，河口沙洲上同時出現 9 隻小天鵝、32 隻白額雁、1 隻鴻雁，以及 1 隻無法確定是寒林豆雁或凍原豆雁的豆雁，都是從北方南下度冬的雁鴨科大型水鳥。鴻雁的野生族群被 IUCN 列為易危（VU）。這裡另有 9 隻黑面琵鷺與 65 隻鸕鷀。',hi:['小天鵝 9 隻','鴻雁','白額雁 32 隻','黑面琵鷺 9 隻','鸕鷀 65 隻']},
 {t:'13:36',p:'無尾港',k:'宜蘭蘇澳・水鳥保護區',n:21,m:61,id:'S416828568',txt:'無尾港是依《野生動物保育法》劃設的水鳥保護區。這裡的浮鴨種類多元：43 隻花嘴鴨、11 隻綠頭鴨、8 隻琵嘴鴨、7 隻小水鴨，以及近危物種羅文鴨；另外也記錄到台灣特有種臺灣竹雞。',hi:['羅文鴨','綠頭鴨 11 隻','琵嘴鴨 8 隻','臺灣竹雞']},
 {t:'15:20',p:'頂寮生態公園',k:'宜蘭蘇澳・生態公園',n:10,m:29,id:'S416828598',txt:'記錄到 35 隻鳳頭潛鴨、1 隻紅頭潛鴨，以及眼睛上方有醒目白色眉斑的白眉鶇。紅頭潛鴨的全球族群被列為易危（VU）。',hi:['紅頭潛鴨','白眉鶇','鳳頭潛鴨 35 隻']}]},
 {n:4,date:'12 月 14 日（一）',area:'員山鄉山區到頭城',sp:33,nw:17,txt:'最後一天進入員山鄉的福山植物園。這裡是低中海拔的闊葉林，鳥相和前三天的水域明顯不同：這天 33 種裡有 17 種是新面孔。下午回到頭城做最後一筆紀錄。',stops:[
 {t:'09:33',p:'福山植物園',k:'宜蘭員山・闊葉林（需事先申請入園）',n:25,m:123,id:'S417066376',txt:'福山植物園需要事先申請才能進入，是觀察森林鳥類的好地點。這次記錄到成群的灰喉山椒鳥（20 隻）、保育類的朱鸝與鴛鴦，還有綠啄木、小啄木、黃腹琉璃、白氏地鶇，以及台灣特有種赤腹山雀、繡眼畫眉。',hi:['朱鸝 2 隻','鴛鴦','灰喉山椒鳥 20 隻','黃腹琉璃','白氏地鶇']},
-{t:'12:54',p:'雙連埤',k:'宜蘭員山',n:4,m:2,id:'S417066384',txt:'全程唯一的定點紀錄，只停留 2 分鐘。鉛色水鶇是溪流環境的代表鳥類，常停在溪石上開合尾羽。',hi:['鉛色水鶇','臺灣藍鵲']},
+{t:'12:54',p:'雙連埤',k:'宜蘭員山',n:4,m:2,id:'S417066384',txt:'全程唯一的定點紀錄。鉛色水鶇是溪流環境的代表鳥類，常停在溪石上開合尾羽。',hi:['鉛色水鶇','臺灣藍鵲']},
 {t:'14:27',p:'下埔',k:'宜蘭頭城',n:7,m:21,id:'S417073338',txt:'最後一筆紀錄出現 1 隻川秋沙。這種以魚為食的秋沙鴨在台灣屬於稀有冬候鳥，為四天的行程留下意外的收尾。',hi:['川秋沙','魚鷹','花嘴鴨 15 隻']}]}
 ];
 const hab=[['田野濕地',57,18,'田寮洋'],['河口與漁港',57,20,'竹安溪口、蘭陽溪口、梗枋漁港'],['山區森林',28,16,'福山植物園、雙連埤'],['城市綠地',28,4,'宜蘭縣政中心'],['魚塭與埤塘',23,4,'頂埔、大塭路、頂寮、下埔'],['海岸保護區',21,4,'無尾港']];
