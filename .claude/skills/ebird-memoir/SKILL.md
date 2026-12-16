@@ -5,7 +5,7 @@ description: 用使用者上傳的 eBird 紀錄（MyEBirdData.csv）做一份色
 
 # eBird 賞鳥回憶錄網頁
 
-範本是 2026 年 12 月田寮洋・宜蘭四天行程的成品：`template/index.html`（線上版是這個儲存庫根目錄的 `index.html`）。新的行程照這份的結構、樣式和寫法做，只換資料、文字和插圖。
+範本是 2026 年 12 月田寮洋・宜蘭四天行程的成品：`template/index.html`（線上版是這個儲存庫的 `2026-12-yilan/index.html`）。新的行程照這份的結構、樣式和寫法做，只換資料、文字和插圖。
 
 ## 使用者的固定偏好
 
@@ -60,5 +60,5 @@ node scripts/check_page.js /絕對路徑/index.html /截圖資料夾
 
 ### 6. 發布
 - **Claude 網頁版**：用 `publish_files` 新建 artifact（index.html 加 img/ 裡的每張圖），標題用使用者給的標題。新 artifact 只有本人能看，提醒使用者從分享選單開放。之後每次修改都用同一個 slug 重新發布；公開後要帶 `shared_live: "public"` 和目前的 `artifact_title`。
-- **GitHub Pages**（使用者確認最後版本後）：放在這個儲存庫的新資料夾，例如 `2027-02-kenting/`，網址會是 `https://majer0522.github.io/yilan-birding/2027-02-kenting/`。根目錄的 `index.html` 是 2026-12 宜蘭這趟，不要覆蓋。推上去後用 `gh api repos/majer0522/yilan-birding/actions/runs` 確認「pages build and deployment」成功。
+- **GitHub Pages**（使用者確認最後版本後）：放在 `birding_journal` 儲存庫的新資料夾，名稱用「年-月-地點」，例如 `2027-02-kenting/`，網址會是 `https://majer0522.github.io/birding_journal/2027-02-kenting/`。已經發布的資料夾（例如 `2026-12-yilan/`）不要覆蓋。同時在根目錄 `index.html`（行程目錄頁）的清單加一張卡片：主視覺圖、標題、日期、一句簡介。推上去後用 `gh api repos/majer0522/birding_journal/actions/runs` 確認「pages build and deployment」成功。
 - 不要把 MyEBirdData.csv 推到 GitHub（裡面有使用者其他行程的紀錄）。
